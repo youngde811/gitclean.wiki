@@ -1,0 +1,3 @@
+Welcome to the Gitclean Wiki. This project is a fork of [BFG Repo Cleaner](https://github.com/rtyley/bfg-repo-cleaner), authored by Roberto Tyley. BFG seems to have been sidelined, and contains a few "features" that make it unsuitable for use in a professional engineering environment. Gitclean is a "live" project, with version 1.0.0 having been released on 12 May, 2020. Bug reports and enhancements are being accepted, and the current version builds cleanly. All automated tests pass successfully.
+
+Until I can write proper documentation, please refer to the [BFG documentation](https://rtyley.github.io/bfg-repo-cleaner/) for detailed information.
